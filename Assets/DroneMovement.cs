@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -11,24 +9,36 @@ public class DroneMovement : MonoBehaviour
     [SerializeField] private float maxAcceleration = 60f;
 
     private Rigidbody rb;
+    private Camera cam;
 
-    private Vector3 mousePos;
+    private Vector2 screenPos;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        cam = Camera.main;
     }
 
     public void GetMouseInWorldPosition(InputAction.CallbackContext cbx)
     {
-        Vector3 rawMousePos = cbx.ReadValue<Vector2>();
-
-        mousePos = Camera.main.ScreenToWorldPoint(rawMousePos);
+        screenPos = cbx.ReadValue<Vector2>();
     }
 
     private void FixedUpdate()
     {
-        Vector3 toMouse = mousePos - transform.position;
+        Mouse mouse = Mouse.current;
+        if (mouse != null)
+        {
+            screenPos = mouse.position.ReadValue();
+        }
+
+        Vector2 clamped = screenPos;
+        clamped.x = Mathf.Clamp(clamped.x, 0f, Screen.width);
+        clamped.y = Mathf.Clamp(clamped.y, 0f, Screen.height);
+
+        Vector3 mouseWorld = cam.ScreenToWorldPoint(new Vector3(clamped.x, clamped.y, 0f));
+
+        Vector3 toMouse = mouseWorld - transform.position;
         toMouse.z = 0f;
         Vector3 desiredVelocity = Vector3.ClampMagnitude(toMouse * followGain, maxSpeed);
         Vector3 velocityError = desiredVelocity - rb.velocity;
