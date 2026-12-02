@@ -11903,14 +11903,6 @@ PrefabInstance:
       propertyPath: percentText
       value: 
       objectReference: {fileID: 9748512}
-    - target: {fileID: 4899862466012739552, guid: 778e2fef0daee824dae74a5f7da9b541, type: 3}
-      propertyPath: m_SortingOrder
-      value: 28
-      objectReference: {fileID: 0}
-    - target: {fileID: 5441044260599374173, guid: 778e2fef0daee824dae74a5f7da9b541, type: 3}
-      propertyPath: m_SortingOrder
-      value: 29
-      objectReference: {fileID: 0}
     - target: {fileID: 6071193571104021362, guid: 778e2fef0daee824dae74a5f7da9b541, type: 3}
       propertyPath: m_Name
       value: astronaut orbital flux

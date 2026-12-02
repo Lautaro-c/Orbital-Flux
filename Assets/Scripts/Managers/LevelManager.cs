@@ -100,11 +100,21 @@ public class LevelManager : MonoBehaviour
 
     private void HandleAstronautDied(AstronautHealth astronaut)
     {
+        Fail("Suit integrity lost");
+    }
+
+    public void Fail(string reason = "")
+    {
         if (!running) return;
         running = false;
 
         Time.timeScale = 0f;
         if (defeatPanel != null) defeatPanel.SetActive(true);
+    }
+
+    public bool IsRescued(AstronautHealth astronaut)
+    {
+        return rescued.Contains(astronaut);
     }
 
     private int CalculateScore(float integrityPercent, float time)

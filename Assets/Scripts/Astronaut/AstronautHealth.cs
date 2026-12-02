@@ -105,4 +105,9 @@ public class AstronautHealth : MonoBehaviour
         forcedInvulnerable = value;
         if (value) pendingDamage = 0f;
     }
+
+    public void Kill(string reason = "")
+    {
+        ApplyDamage(maxIntegrity);
+    }
 }

@@ -13233,7 +13233,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 45a03314e7021db4dad436c550c8cd3b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  maxIntegrity: 500
+  maxIntegrity: 100
   minImpactSpeed: 3
   damageScale: 1
   damageExponent: 1.2
