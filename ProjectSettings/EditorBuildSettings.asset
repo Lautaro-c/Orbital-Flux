@@ -32,5 +32,11 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Level8.unity
     guid: be562e2ed0162854b80bede7887ebbe0
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: 4c3c52197be826548903641702663682
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: 1dea6c1ee2335dc45ab0041b080342ad
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
