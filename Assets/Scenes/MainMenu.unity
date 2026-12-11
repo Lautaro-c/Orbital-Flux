@@ -4685,6 +4685,12 @@ MonoBehaviour:
     sceneName: Level4
   - button: {fileID: 170523716}
     sceneName: Level5
+  - button: {fileID: 170523716}
+    sceneName: Level6
+  - button: {fileID: 170523716}
+    sceneName: Level7
+  - button: {fileID: 170523716}
+    sceneName: Level8
   levelsBackButton: {fileID: 736309016}
   audioAndVideoButton: {fileID: 1221952492}
   controlsButton: {fileID: 1928373216}
