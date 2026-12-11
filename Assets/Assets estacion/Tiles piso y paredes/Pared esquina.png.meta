@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Pared esquina_0: 317991800025369128
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

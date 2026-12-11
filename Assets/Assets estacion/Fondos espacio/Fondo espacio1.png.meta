@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Fondo espacio1_0: 8758536045403887805
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

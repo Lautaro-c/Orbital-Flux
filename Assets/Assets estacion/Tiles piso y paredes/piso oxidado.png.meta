@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      piso oxidado_0: 1744027872517262811
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

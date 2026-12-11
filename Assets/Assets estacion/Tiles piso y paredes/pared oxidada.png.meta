@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      pared oxidada_0: -219638872068368508
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

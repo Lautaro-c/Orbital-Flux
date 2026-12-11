@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      piso roto_0: 6616146772044626940
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

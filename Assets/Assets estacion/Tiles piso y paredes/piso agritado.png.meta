@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      piso agritado_0: -3020004069627497787
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

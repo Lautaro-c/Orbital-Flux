@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      astronauta menu_0: 2327710863301552878
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -322,7 +322,16 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      dron para el menu_0: 9100035184718419238
+      dron para el menu_1: 7466111227081579414
+      dron para el menu_2: -7530296157541832947
+      dron para el menu_3: -5007568725346678244
+      dron para el menu_4: -1335043782389164907
+      dron para el menu_5: 4141465677042839073
+      dron para el menu_6: 7813199271570450985
+      dron para el menu_7: -5974478721869838588
+      dron para el menu_8: -4246896346035431311
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

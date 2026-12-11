@@ -130,7 +130,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      Puerta cerrada derecha_0: 1801411153198300617
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
